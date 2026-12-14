@@ -134,11 +134,22 @@ title: Home
                 <div class="timeline" style="max-width: 1140px">
                     <div class="timeline__wrap">
                         <div class="timeline__items">
+                              <div class="timeline__item">
+                                <div class="eventCard timeline__content">
+                                    <div class="eventCardTitle">Tech Milestone</div>
+                                        <div class="d-flex flex-column align-items-start pt-4">
+                                            <div>Aug 2026</div>
+                                            <div class="mt-2 eventCardPostTitle">GMAsia is excited to launch GMAsia Campus PLUS</div>
+                                            <div class="mt-2">OAX is thrilled to support GMAsia's Campus upgrade - the dev team has worked hard to create an upgraded e-learning experience, with Campus PLUS. Enjoy a more interactive, hands-on AI learning experience.</div>
+                                            <a href="https://gmasia.ai/campus" class="btn btn-default mt-3 mt-lg-4 px-4 eventCardBtn">Learn More</a>
+                                        </div>
+                                </div>
+                            </div>
                              <div class="timeline__item">
                                 <div class="eventCard timeline__content">
                                     <div class="eventCardTitle">Business Milestone</div>
                                         <div class="d-flex flex-column align-items-start pt-4">
-                                            <div>COMING SOON: Aug 2026</div>
+                                            <div>Aug 2026</div>
                                             <div class="mt-2 eventCardPostTitle">OAX & GMAsia Supports AI Tinkerers AI Community Meetup</div>
                                             <div class="mt-2">Alongside GMAsia, OAX is proud to support and sponsor AI Tinkerers HK, the local chapter of the global AI Tinkerers Network. In this coming session, we hope to share more about GMAsia's journey - Stay tuned!</div>
                                             <a href="https://hong-kong.aitinkerers.org/" class="btn btn-default mt-3 mt-lg-4 px-4 eventCardBtn">Learn More</a>
