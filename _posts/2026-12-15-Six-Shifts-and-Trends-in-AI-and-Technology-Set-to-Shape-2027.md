@@ -97,6 +97,6 @@ Our view is clear: the organizations, teams, and individuals who treat 2027 as a
 
 Those who simply add more automation without hardening the systems around it will accumulate risk and cleanup cost. Speed without judgment and proactive defense is not progress, it is leverage pointed in the wrong direction.
 
-That is the perspective OAX will continue to bring, curating the signal, cutting the noise, and examining what these shifts mean in practice in 2027. While GMAsia will turn the same lens into practical upskilling for the knowledge workforce across Asia. The goal is not to track every new capability, it is to help you decide which ones deserve your attention and to practically work under the dynamically evolving AI landscape.
+That is the perspective OAX will continue to bring, curating the signal, cutting the noise, and examining what these shifts mean in practice in 2027. While <a href="https://www.gmasia.ai">GMAsia</a> will turn the same lens into practical upskilling for the knowledge workforce across Asia. The goal is not to track every new capability, it is to help you decide which ones deserve your attention and to practically work under the dynamically evolving AI landscape.
 
 <i>Disclaimer: The above is an opinion piece written by an authorized author, but in no way represents the official standpoint of OAX Foundation Limited, nor should it be meant to serve as investment advice.</i>
